@@ -2,8 +2,8 @@
 ## By Dr. N SARAVANAN, TSML006,ASSISTANT PROFESSOR,AIML,SEC
 ## Date: 21-11-2026
 
-## NAME: PRIYANGA R
-## REG NO: 212223230161
+## NAME: Akbar I
+## REG NO: 212224230014
 
 A compact Python implementation of two dynamic-programming methods for solving a stochastic grid-world Markov decision process (MDP):
 
